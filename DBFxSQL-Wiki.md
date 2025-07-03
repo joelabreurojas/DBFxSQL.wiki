@@ -1,5 +1,3 @@
-# DBFxSQL Wiki
-
 ## Home (Overview)
 
 **DBFxSQL** is a CLI tool that enables seamless data consistency between legacy DBF (dBase) files and modern SQL databases during migration projects. 
